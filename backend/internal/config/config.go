@@ -24,7 +24,7 @@ type DatabaseSettings struct {
 	Password string `env:"POSTGRES_DB_PASSWORD" envDefault:"postgres"`
 	Host     string `env:"POSTGRES_DB_HOST" envDefault:"localhost"`
 	Port     string `env:"POSTGRES_DB_PORT" envDefault:"5432"`
-	DbName   string `env:"POSTGRES_DB_NAME" envDefault:"dnsc_db"`
+	DbName   string `env:"POSTGRES_DB_NAME" envDefault:"cortex_db"`
 	SSLMode  string `env:"POSTGRES_DB_SSLMODE" envDefault:"require"`
 }
 
